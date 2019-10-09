@@ -2,7 +2,7 @@
 
 ## Resources
 
-### Guides
+### Tools 
 * Entrez
 * Biopython
 * PubMed
