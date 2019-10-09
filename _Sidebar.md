@@ -1,7 +1,8 @@
-# Resources
+# CmpE492 Project
 
-## Guides
+## Resources
 
+### Guides
 * Entrez
 * Biopython
 * PubMed
