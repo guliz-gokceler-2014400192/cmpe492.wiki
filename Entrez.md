@@ -31,5 +31,6 @@ Some of the databases that Entrez searches are as following:
 
 In addition to using the search engine forms to query the data in Entrez, NCBI provides the Entrez Programming Utilities (eUtils) for more direct access to query results. 
 
-[https://www.youtube.com/watch?v=0pRvEDS6Afw](https://www.youtube.com/watch?v=0pRvEDS6Afw)
+Some functional usage of NCBI details may be found in
+[https://www.youtube.com/watch?v=0pRvEDS6Afw](https://www.youtube.com/watch?v=0pRvEDS6Afw).
  
