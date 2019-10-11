@@ -26,4 +26,14 @@ Conditions such as anxiety, autism, depression, post-traumatic stress disorder, 
 * amygdaloid nucleus
 * amygdalas
 * amygdalase
+
+**3. Related Words**
+
+* fight-or-flight
+* almond-shape
+* medial temporal lobe
+* deep within temporal lobe
+* autonomic responses associated with fear
+* fear and hormonal secretions
+
 * limbic-system
