@@ -1,4 +1,6 @@
-![Biopython](http://biopython.org/assets/images/biopython_logo_s.png)
+<p align="center">
+  <img width="600" height="350" src="http://biopython.org/assets/images/biopython_logo_s.png">
+</p> 
 
 ## 1. What is Biopython?
 
