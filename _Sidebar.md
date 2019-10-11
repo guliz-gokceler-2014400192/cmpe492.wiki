@@ -8,4 +8,4 @@
 * [PubMed](https://github.com/guliz-gokceler-2014400192/cmpe492/wiki/PubMed)
 
 ## Researches
-* Amygdala
+* [Amygdala](https://github.com/guliz-gokceler-2014400192/cmpe492/wiki/Amygdala)
