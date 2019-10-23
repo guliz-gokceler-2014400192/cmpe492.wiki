@@ -16,16 +16,23 @@ Conditions such as anxiety, autism, depression, post-traumatic stress disorder, 
 
 **2. Synonyms of Amygdala**
 
-*  corpus amygdaloideum
-*  amygdalae
-*  amygdale
-*  amygdalar
-* amygdalotomy
-* amygdaliform
-* amygdule
-* amygdaloid nucleus
-* amygdalas
-* amygdalase
+* Corpus Amygdaloideum
+* Amygdalae
+* Amygdale
+* Amygdalar
+* Amygdalotomy
+* Amygdaliform
+* Amygdule
+* Amygdaloid Nucleus
+* Amygdalas
+* Amygdalase
+* Amygdaloid Body
+* Amygdaloid Complex
+* Amygdaloid Nuclear Groups
+* Amygdaloid Nuclear Complex
+* Archistriatum
+* Corpus Amygdalae
+* Amyg
 
 **3. Related Words**
 
