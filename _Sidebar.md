@@ -9,3 +9,5 @@
 
 ## Researches
 * [Amygdala](https://github.com/guliz-gokceler-2014400192/cmpe492/wiki/Amygdala)
+
+## Weekly Report
